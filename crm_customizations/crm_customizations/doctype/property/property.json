@@ -1,0 +1,262 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:property_name",
+ "creation": "2026-04-06 13:22:38.340491",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_camt",
+  "created_from_opportunity",
+  "date",
+  "property_name",
+  "column_break_65or",
+  "active",
+  "status",
+  "landlord_details_tab",
+  "landlord",
+  "column_break_wzfw",
+  "coowner_available",
+  "co_owners_section",
+  "co_owner_details",
+  "location_details_tab",
+  "address_line_1",
+  "city",
+  "state",
+  "column_break_o02e",
+  "country",
+  "pincode",
+  "gpsmap_details_section",
+  "latitude",
+  "longitude",
+  "column_break_yanl",
+  "google_map_link",
+  "property_specifications_tab",
+  "bhk_type",
+  "area_sqft",
+  "column_break_w6qz",
+  "floor",
+  "furnishing_status",
+  "reference_section",
+  "opportunity",
+  "column_break_e3ys",
+  "property_onboarding_request"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_camt",
+   "fieldtype": "Section Break",
+   "label": "Basic Details"
+  },
+  {
+   "fieldname": "property_name",
+   "fieldtype": "Data",
+   "label": "Property Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Property Type",
+   "options": "\nApartment\nVilla\nFlat"
+  },
+  {
+   "fieldname": "column_break_65or",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "landlord_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "LandLord Details"
+  },
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "label": "LandLord",
+   "options": "Customer"
+  },
+  {
+   "default": "0",
+   "fieldname": "coowner_available",
+   "fieldtype": "Check",
+   "label": "Co-owner Available"
+  },
+  {
+   "depends_on": "eval:doc.coowner_available==1;",
+   "fieldname": "co_owners_section",
+   "fieldtype": "Section Break",
+   "label": "Co-Owners"
+  },
+  {
+   "fieldname": "co_owner_details",
+   "fieldtype": "Table",
+   "label": "Co Owner Details",
+   "options": "Co Owner Details"
+  },
+  {
+   "fieldname": "column_break_wzfw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "location_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location Details"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "pincode",
+   "fieldtype": "Data",
+   "label": "Pincode"
+  },
+  {
+   "fieldname": "column_break_o02e",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gpsmap_details_section",
+   "fieldtype": "Section Break",
+   "label": "Gps/Map Details"
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Data",
+   "label": "Latitude"
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Data",
+   "label": "Longitude"
+  },
+  {
+   "fieldname": "column_break_yanl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "google_map_link",
+   "fieldtype": "Data",
+   "label": "Google Map Link"
+  },
+  {
+   "fieldname": "property_specifications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Property Specifications"
+  },
+  {
+   "fieldname": "bhk_type",
+   "fieldtype": "Select",
+   "label": "BHK Type",
+   "options": "1 BHK\n2 BHK\n3 BHK\n4 BHK"
+  },
+  {
+   "fieldname": "area_sqft",
+   "fieldtype": "Float",
+   "label": "Area (Sqft)"
+  },
+  {
+   "fieldname": "column_break_w6qz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "label": "Floor"
+  },
+  {
+   "fieldname": "furnishing_status",
+   "fieldtype": "Select",
+   "label": "Furnishing Status",
+   "options": "\nFurnished\nSemi-Furnished\nUnfurnished"
+  },
+  {
+   "default": "0",
+   "fieldname": "created_from_opportunity",
+   "fieldtype": "Check",
+   "label": "Created From Opportunity"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "reference_section",
+   "fieldtype": "Section Break",
+   "label": "Reference"
+  },
+  {
+   "fieldname": "opportunity",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Opportunity",
+   "options": "Opportunity"
+  },
+  {
+   "fieldname": "column_break_e3ys",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_onboarding_request",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Property Onboarding Request",
+   "options": "Property Onboarding Request"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-08 11:36:27.522003",
+ "modified_by": "Administrator",
+ "module": "Crm Customizations",
+ "name": "Property",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MC-.######",
+ "creation": "2026-04-07 14:59:51.990725",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_naaj",
+  "contract_date",
+  "contract_status",
+  "opportunity",
+  "column_break_e6zd",
+  "landlord",
+  "property",
+  "has_coowner",
+  "signature_section_section",
+  "signature_type",
+  "signed_on",
+  "signed_by",
+  "column_break_jai1",
+  "pandadoc_id",
+  "signed_document",
+  "co_owner_details_section",
+  "contract_co_owner_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_naaj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "opportunity",
+   "fieldtype": "Link",
+   "label": "Opportunity",
+   "options": "Opportunity"
+  },
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "label": "LandLord",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property"
+  },
+  {
+   "fieldname": "contract_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Contract Date"
+  },
+  {
+   "fieldname": "signature_section_section",
+   "fieldtype": "Section Break",
+   "label": "Signature Section"
+  },
+  {
+   "fieldname": "signature_type",
+   "fieldtype": "Select",
+   "label": "Signature Type",
+   "options": "\nDigital\nManual"
+  },
+  {
+   "fieldname": "column_break_e6zd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jai1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signed_on",
+   "fieldtype": "Date",
+   "label": "Signed On"
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "label": "Signed By"
+  },
+  {
+   "fieldname": "signed_document",
+   "fieldtype": "Attach",
+   "label": "Signed Document"
+  },
+  {
+   "fieldname": "pandadoc_id",
+   "fieldtype": "Data",
+   "label": "PandaDoc ID"
+  },
+  {
+   "fieldname": "contract_status",
+   "fieldtype": "Select",
+   "label": "Contract Status",
+   "options": "Draft\nSent\nPartially Signed\nSigned\nCancelled"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_coowner",
+   "fieldtype": "Check",
+   "label": "Has Co-Owner"
+  },
+  {
+   "depends_on": "eval:doc.has_coowner==1;",
+   "fieldname": "co_owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Co owner Details"
+  },
+  {
+   "fieldname": "contract_co_owner_details",
+   "fieldtype": "Table",
+   "label": "Contract Co owner Details",
+   "options": "Contract Co owner Details"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-08 09:42:36.187841",
+ "modified_by": "Administrator",
+ "module": "Crm Customizations",
+ "name": "Management Contract",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

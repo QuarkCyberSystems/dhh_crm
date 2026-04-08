@@ -1,0 +1,23 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-04-06 15:49:43.809971",
+  "name": "Proposal Sent",
+  "stage_name": "Proposal Sent"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-04-07 08:42:19.738712",
+  "name": "Quotation submitted",
+  "stage_name": "Quotation submitted"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sales Stage",
+  "modified": "2026-04-06 15:49:02.518816",
+  "name": "Proposal Required",
+  "stage_name": "Proposal Required"
+ }
+]

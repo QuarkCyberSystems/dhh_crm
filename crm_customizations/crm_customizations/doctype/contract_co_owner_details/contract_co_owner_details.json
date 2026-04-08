@@ -1,0 +1,64 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-07 16:05:00.035135",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_azz9",
+  "co_owner_name",
+  "column_break_5y8c",
+  "email",
+  "signed"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_azz9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "co_owner_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Co owner Name"
+  },
+  {
+   "fieldname": "column_break_5y8c",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Email"
+  },
+  {
+   "default": "0",
+   "fieldname": "signed",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Signed"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-07 16:06:21.364721",
+ "modified_by": "Administrator",
+ "module": "Crm Customizations",
+ "name": "Contract Co owner Details",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-02 12:32:48.880574",
+  "name": "Reject",
+  "workflow_action_name": "Reject"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-02 12:32:48.881567",
+  "name": "Review",
+  "workflow_action_name": "Review"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:19:14.864891",
+  "name": "Contacted",
+  "workflow_action_name": "Contacted"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:19:59.302917",
+  "name": "Interested",
+  "workflow_action_name": "Interested"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:20:43.260962",
+  "name": "Contact Lead",
+  "workflow_action_name": "Contact Lead"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:20:56.637115",
+  "name": "Mark Interested",
+  "workflow_action_name": "Mark Interested"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:22:58.279614",
+  "name": "Convert to Opportunity",
+  "workflow_action_name": "Convert to Opportunity"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:49:20.095950",
+  "name": "Mark Engaged",
+  "workflow_action_name": "Mark Engaged"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 11:24:45.995128",
+  "name": "Submit",
+  "workflow_action_name": "Submit"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 11:28:38.691878",
+  "name": "Mark Signed",
+  "workflow_action_name": "Mark Signed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 16:57:00.929092",
+  "name": "Send Contract",
+  "workflow_action_name": "Send Contract"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 17:02:18.884983",
+  "name": "Cancelled",
+  "workflow_action_name": "Cancelled"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-02 12:32:48.878312",
+  "name": "Approve",
+  "workflow_action_name": "Approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:22:01.262567",
+  "name": "Reject Lead",
+  "workflow_action_name": "Reject Lead"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-06 08:22:32.436399",
+  "name": "Qualify Lead",
+  "workflow_action_name": "Qualify Lead"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 16:57:38.547325",
+  "name": "Partial Sign",
+  "workflow_action_name": "Partial Sign"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 11:28:07.751087",
+  "name": "Send Agreement",
+  "workflow_action_name": "Send Agreement"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-04-07 16:58:14.123432",
+  "name": "Complete Sign",
+  "workflow_action_name": "Complete Sign"
+ }
+]

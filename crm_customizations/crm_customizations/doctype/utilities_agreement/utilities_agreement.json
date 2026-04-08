@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "UTA-.######",
+ "creation": "2026-04-08 09:48:28.131120",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_pqum",
+  "date",
+  "opportunity",
+  "has_coowner",
+  "column_break_kkod",
+  "management_contract",
+  "landlord",
+  "utilities_details_section",
+  "electricity_account",
+  "water_account",
+  "column_break_hk3a",
+  "gas_account",
+  "service_charges",
+  "co_owner_details_section",
+  "utilities_co_owner_details",
+  "signature_section_tab",
+  "status",
+  "signed_on",
+  "signed_by",
+  "column_break_7d57",
+  "signature_type",
+  "pandadoc_id",
+  "signed_document"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_pqum",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Date"
+  },
+  {
+   "fieldname": "opportunity",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Opportunity",
+   "options": "Opportunity"
+  },
+  {
+   "fieldname": "column_break_kkod",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "management_contract",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Management Contract",
+   "options": "Management Contract"
+  },
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Landlord",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "utilities_details_section",
+   "fieldtype": "Section Break",
+   "label": "Utilities Details"
+  },
+  {
+   "fieldname": "electricity_account",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Electricity Account"
+  },
+  {
+   "fieldname": "water_account",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Water Account"
+  },
+  {
+   "fieldname": "column_break_hk3a",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gas_account",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Gas Account"
+  },
+  {
+   "fieldname": "service_charges",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Service Charges"
+  },
+  {
+   "fieldname": "signature_section_tab",
+   "fieldtype": "Tab Break",
+   "label": "Signature Section"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Draft\nSent\nPartially Signed\nSigned"
+  },
+  {
+   "fieldname": "signed_on",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Signed On"
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Signed By"
+  },
+  {
+   "fieldname": "column_break_7d57",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signature_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Signature Type",
+   "options": "\nManual\nDigital"
+  },
+  {
+   "fieldname": "pandadoc_id",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "PandaDoc ID"
+  },
+  {
+   "fieldname": "signed_document",
+   "fieldtype": "Attach",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Signed Document"
+  },
+  {
+   "depends_on": "eval:doc.has_coowner==1;",
+   "fieldname": "co_owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Co Owner Details"
+  },
+  {
+   "fieldname": "utilities_co_owner_details",
+   "fieldtype": "Table",
+   "label": "Utilities Co Owner Details",
+   "options": "Utilities Co Owner Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_coowner",
+   "fieldtype": "Check",
+   "label": "Has Coowner"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-08 14:41:20.267631",
+ "modified_by": "Administrator",
+ "module": "Crm Customizations",
+ "name": "Utilities Agreement",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
