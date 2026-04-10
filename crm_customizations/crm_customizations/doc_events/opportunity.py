@@ -25,6 +25,7 @@ def create_inspection_request(doc, method):
         frappe.msgprint("Inspection Request created successfully.")
 
 
+#document collection todo..............
 
 def todo_creation(doc, method):
     # Avoid running on new doc
@@ -47,14 +48,17 @@ def todo_creation(doc, method):
                 "reference_name": doc.name
             }).insert(ignore_permissions=True)
 
-    if doc.status == "Property Inspected":
+    if doc.status == "Property Inspected" and doc.custom__inspection_required == 1:
+        create_todo("Collect Documents")
+
+    elif doc.status == "Quotation" and doc.custom__inspection_required == 0:
         create_todo("Collect Documents")
 
 
 
 
 
-
+#quotation creation todo..............
 
 def proposal_todo(doc, method):
     if doc.sales_stage != "Proposal Required":
@@ -119,7 +123,7 @@ def create_folder(doc, method):
             "is_folder": 1
         }).insert(ignore_permissions=True)
 
-
+#Property onboarding todo......
 
 def create_onboarding_todo(doc, method):
 
@@ -190,3 +194,40 @@ def create_commission(doc, method):
     commission.insert(ignore_permissions=True)
 
     frappe.msgprint(f"Commission created: {commission.name}")
+
+
+
+
+#partner onboarding todo..............
+def create_partner_onboarding_todo(doc, method):
+
+    # Run only for Partner pipeline
+    if doc.opportunity_type != "Partner":
+        return
+
+    # Trigger only when Agreement Signed
+    if doc.status != "Agreement Signed":
+        return
+
+    description = f"Initiate Partner Onboarding (Set up Account for User){doc.name}"
+
+    # Prevent duplicate ToDo
+    exists = frappe.db.exists("ToDo", {
+        "reference_type": "Opportunity",
+        "reference_name": doc.name,
+        "description": description,
+        "status": "Open"
+    })
+
+    if exists:
+        return
+
+    # manager = "manager@company.com"
+
+    frappe.get_doc({
+        "doctype": "ToDo",
+        "allocated_to": doc.owner,
+        "description": description,
+        "reference_type": "Opportunity",
+        "reference_name": doc.name
+    }).insert(ignore_permissions=True)

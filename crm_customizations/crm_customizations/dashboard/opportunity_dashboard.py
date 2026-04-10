@@ -13,6 +13,8 @@ def get_opportunity_dashboard_data(data):
             {"label": _("Property Onboarding Request"), "items": ["Property Onboarding Request"]},
             {"label": _("Commission"), "items": ["Commission"]},
             {"label": _("Property"), "items": ["Property"]},
+            {"label": _("Agreement"), "items": ["Agreement"]},
+
         
 
 

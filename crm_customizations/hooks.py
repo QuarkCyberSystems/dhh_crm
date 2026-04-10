@@ -153,7 +153,11 @@ doc_events = {
             "crm_customizations.crm_customizations.doc_events.opportunity.proposal_todo"
             ],
 
-        "on_update": "crm_customizations.crm_customizations.doc_events.opportunity.create_commission"
+        "on_update": 
+            [
+                "crm_customizations.crm_customizations.doc_events.opportunity.create_commission",
+                "crm_customizations.crm_customizations.doc_events.opportunity.create_partner_onboarding_todo"
+            ]
 	},
 
     "Lead": {

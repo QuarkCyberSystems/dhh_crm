@@ -9,10 +9,12 @@
   "section_break_fyzh",
   "date",
   "opportunity",
-  "commission_type",
+  "opportunity_owner",
+  "opportunity_type",
   "column_break_2kkz",
   "quotation",
   "amount",
+  "commission_type",
   "commission_amount"
  ],
  "fields": [
@@ -66,12 +68,28 @@
    "fieldname": "commission_amount",
    "fieldtype": "Currency",
    "label": "Commission Amount"
+  },
+  {
+   "fetch_from": "opportunity.opportunity_owner",
+   "fieldname": "opportunity_owner",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Opportunity Owner"
+  },
+  {
+   "fetch_from": "opportunity.opportunity_type",
+   "fieldname": "opportunity_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Opportunity Type"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-04-08 14:08:33.559658",
+ "modified": "2026-04-09 16:34:07.528858",
  "modified_by": "Administrator",
  "module": "Crm Customizations",
  "name": "Commission",

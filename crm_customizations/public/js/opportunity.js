@@ -1,6 +1,22 @@
 frappe.ui.form.on("Opportunity", {
     refresh(frm) {
 
+
+        if (frm.doc.opportunity_type === "Partner" && frm.doc.status === "Pre Agreement") {
+
+            let btn = frm.add_custom_button('Agreement', () => {
+
+                frappe.new_doc('Agreement', {
+                    opportunity: frm.doc.name,
+                    partner_name: frm.doc.party_name
+                });
+
+            });
+
+            $(btn).removeClass('btn-default').addClass('btn-dark');
+        }
+  
+
         // Check Contract Status
         if (frm.doc.status === "Contracts Signed") {
 

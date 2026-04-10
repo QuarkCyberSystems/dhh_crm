@@ -40,45 +40,82 @@ def create_opportunity_from_lead(doc, method):
     if doc.status != "Converted":
         return
 
-    # Prevent duplicate Opportunity (ignore cancelled)
+    # Set status & type
+    if doc.type == "Partner":
+        status = "Pre Agreement"
+    else:
+        status = "Open"
+
+    # Prevent duplicate Opportunity
     existing_opportunity = frappe.db.exists(
         "Opportunity",
         {
             "opportunity_from": "Lead",
             "party_name": doc.name,
-            # "docstatus": ["!=", 2]
         }
     )
 
     if existing_opportunity:
         return
 
-    # Determine customer name safely
-    # customer_name = doc.company_name or doc.lead_name
-
     # Create Opportunity
     opportunity = frappe.get_doc({
         "doctype": "Opportunity",
         "opportunity_from": "Lead",
         "party_name": doc.name,
-        "sales_stage": "Proposal Required",
-        # "customer_name": customer_name,
-        # "opportunity_name": customer_name,
-        "status": "Open"
+        "status": status,
+        "opportunity_type": doc.type or "",
+        "sales_stage": "Proposal Required"
     })
 
     opportunity.insert(ignore_permissions=True)
 
-    # Optional: Link back to Lead
-    frappe.msgprint(f"Opportunity {opportunity.name} created")
+    frappe.msgprint(f"Opportunity {opportunity.name} created successfully")
 
+# def create_opportunity_from_lead(doc, method):
+
+#     # Run only when Lead is Converted
+#     if doc.status != "Converted":
+#         return
+
+#     # Prevent duplicate Opportunity (ignore cancelled)
+#     existing_opportunity = frappe.db.exists(
+#         "Opportunity",
+#         {
+#             "opportunity_from": "Lead",
+#             "party_name": doc.name,
+#             # "docstatus": ["!=", 2]
+#         }
+#     )
+
+#     if existing_opportunity:
+#         return
+
+#     # Determine customer name safely
+#     # customer_name = doc.company_name or doc.lead_name
+
+#     # Create Opportunity
+#     opportunity = frappe.get_doc({
+#         "doctype": "Opportunity",
+#         "opportunity_from": "Lead",
+#         "party_name": doc.name,
+#         "sales_stage": "Proposal Required",
+#         # "customer_name": customer_name,
+#         # "opportunity_name": customer_name,
+#         "status": "Open"
+#     })
+
+#     opportunity.insert(ignore_permissions=True)
+
+#     # Optional: Link back to Lead
+#     frappe.msgprint(f"Opportunity {opportunity.name} created")
 
 
 
 
 def create_followup_todo(doc, method):
 
-    
+
     # Run only when status changes to Engaged
     if doc.workflow_state == "Engaged":
         # 🔴
