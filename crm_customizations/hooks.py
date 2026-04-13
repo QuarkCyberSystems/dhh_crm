@@ -44,7 +44,8 @@ app_license = "mit"
 
 # include js in doctype views
 doctype_js = {
-        "Opportunity" : "public/js/opportunity.js"
+        "Opportunity" : "public/js/opportunity.js",
+        "Lead": "public/js/lead.js"
     }
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
@@ -156,7 +157,8 @@ doc_events = {
         "on_update": 
             [
                 "crm_customizations.crm_customizations.doc_events.opportunity.create_commission",
-                "crm_customizations.crm_customizations.doc_events.opportunity.create_partner_onboarding_todo"
+                "crm_customizations.crm_customizations.doc_events.opportunity.create_partner_onboarding_todo",
+                "crm_customizations.crm_customizations.doc_events.opportunity.create_customer_on_agreement_sign"
             ]
 	},
 

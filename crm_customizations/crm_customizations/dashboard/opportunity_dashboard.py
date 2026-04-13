@@ -14,6 +14,7 @@ def get_opportunity_dashboard_data(data):
             {"label": _("Commission"), "items": ["Commission"]},
             {"label": _("Property"), "items": ["Property"]},
             {"label": _("Agreement"), "items": ["Agreement"]},
+            {"label": _("Customer"), "items": ["Customer"]}
 
         
 

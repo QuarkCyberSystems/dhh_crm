@@ -231,3 +231,49 @@ def create_partner_onboarding_todo(doc, method):
         "reference_type": "Opportunity",
         "reference_name": doc.name
     }).insert(ignore_permissions=True)
+
+
+
+#auto create customer when Agreement signed(Partner onboarding process)
+def create_customer_on_agreement_sign(doc, method):
+
+    # Run only for Partner pipeline
+    if doc.opportunity_type != "Partner":
+        return
+
+    # Run only when Agreement Signed
+    if doc.status != "Agreement Signed":
+        return
+
+    customer_name = None
+
+    # Get customer name from Lead
+    if doc.opportunity_from == "Lead" and doc.party_name:
+        lead = frappe.get_doc("Lead", doc.party_name)
+        customer_name = lead.lead_name 
+
+    # Fallback (safety)
+    if not customer_name:
+        customer_name = doc.party_name
+
+    # Prevent duplicate Customer
+    existing_customer = frappe.db.exists("Customer", {
+        "customer_name": customer_name
+    })
+
+    if existing_customer:
+        return
+
+    # Create Customer
+    customer = frappe.get_doc({
+        "doctype": "Customer",
+        "customer_name": customer_name,
+        "lead_name": doc.party_name or "",
+        "opportunity_name": doc.name,
+        "custom_opportunity": doc.name,
+        "customer_type": "Partnership",
+        "customer_group": "Strategic Partner"
+    })
+
+    customer.insert(ignore_permissions=True)
+    frappe.msgprint(f"Customer {customer.name} created successfully")
